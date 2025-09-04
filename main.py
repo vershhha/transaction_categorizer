@@ -5,7 +5,6 @@ from transactions.history import view_category_history
 from analytics.pyspark_analysis import show_analysis
 from aws.aws_pipeline import aws_pipeline_flow
 
-#aws sso login --profile vershha-sso
 def main():
     print("Welcome to Transaction Categorizer!")
 
