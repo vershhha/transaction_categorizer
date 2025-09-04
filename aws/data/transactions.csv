@@ -1,0 +1,11 @@
+transaction_id,amount,description,category_id,transaction_time,payment_mode,payment_to,transaction_type
+T007,1200.0,Electricity bill,4,2025-06-10 10:05:00,Online,Power Corp,Debit
+T052,120.0,Random gift,16,2023-12-13 18:23:00,Card,Gift Store,Debit
+T042,1000.0,Flight booking,9,2023-07-07 22:22:00,Online,Airlines,Debit
+T035,75.0,Metro ticket,3,2023-01-08 08:54:00,Cash,Metro Dept,Debit
+T049,200.0,Spotify subscription,6,2022-11-27 17:22:00,Online,Spotify,Debit
+T021,450.0,Amazon purchase,8,2022-02-03 21:17:00,Online,Amazon,Debit
+T069,30.0,Stationery,16,2020-11-08 07:17:00,Cash,Stationery Shop,Debit
+T028,250.0,Medical bills,7,2019-10-31 11:44:00,Online,Hospital,Debit
+T014,120.0,Pharmacy visit,7,2019-03-14 12:03:00,Cash,Apollo Pharmacy,Debit
+T051,45.0,Stationery purchase,16,2019-02-09 11:32:00,Cash,Local Shop,Debit

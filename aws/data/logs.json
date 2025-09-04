@@ -1,0 +1,50 @@
+[
+  {
+    "_id": {
+      "$oid": "68b58bd0d92ccc3b37d74f17"
+    },
+    "user_id": "U002",
+    "transaction_id": "T003",
+    "old_category_id": 16,
+    "new_category_id": "9",
+    "changed_at": {
+      "$date": "2025-09-01T12:04:32.479Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68b466a499c8d06811f51d11"
+    },
+    "user_id": "U002",
+    "transaction_id": "T003",
+    "old_category_id": 16,
+    "new_category_id": "16",
+    "changed_at": {
+      "$date": "2025-08-31T15:13:39.769Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68b45e24496db65cd8300676"
+    },
+    "user_id": "U002",
+    "transaction_id": "T004",
+    "old_category_id": 16,
+    "new_category_id": "6",
+    "changed_at": {
+      "$date": "2025-08-31T14:37:24.172Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68b45e24496db65cd8300675"
+    },
+    "user_id": "U002",
+    "transaction_id": "T003",
+    "old_category_id": 16,
+    "new_category_id": "6",
+    "changed_at": {
+      "$date": "2025-08-31T14:37:23.807Z"
+    }
+  }
+]
