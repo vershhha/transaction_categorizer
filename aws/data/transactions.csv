@@ -1,11 +1,10 @@
 transaction_id,amount,description,category_id,transaction_time,payment_mode,payment_to,transaction_type
-T007,1200.0,Electricity bill,4,2025-06-10 10:05:00,Online,Power Corp,Debit
-T052,120.0,Random gift,16,2023-12-13 18:23:00,Card,Gift Store,Debit
-T042,1000.0,Flight booking,9,2023-07-07 22:22:00,Online,Airlines,Debit
-T035,75.0,Metro ticket,3,2023-01-08 08:54:00,Cash,Metro Dept,Debit
-T049,200.0,Spotify subscription,6,2022-11-27 17:22:00,Online,Spotify,Debit
-T021,450.0,Amazon purchase,8,2022-02-03 21:17:00,Online,Amazon,Debit
-T069,30.0,Stationery,16,2020-11-08 07:17:00,Cash,Stationery Shop,Debit
-T028,250.0,Medical bills,7,2019-10-31 11:44:00,Online,Hospital,Debit
-T014,120.0,Pharmacy visit,7,2019-03-14 12:03:00,Cash,Apollo Pharmacy,Debit
-T051,45.0,Stationery purchase,16,2019-02-09 11:32:00,Cash,Local Shop,Debit
+T012,300.0,Fuel refill,3,2025-05-18 13:22:00,Card,Fuel Station,Debit
+T062,40.0,Parking,8,2025-02-28 09:23:00,Cash,Parking Lot,Debit
+T040,75.0,Haircut,14,2024-11-21 11:02:00,Cash,Salon,Debit
+T074,100.0,Donation,8,2022-12-27 19:14:00,Online,Charity Org,Debit
+T033,60.0,Cafe lunch,2,2021-08-14 12:01:00,Cash,Cafe Mocha,Debit
+T061,100.0,Subscription fee,16,2021-02-23 11:41:00,Online,Service,Debit
+T019,95.0,Spotify subscription,6,2021-01-15 09:22:00,Card,Spotify,Debit
+T047,300.0,Amazon purchase,8,2020-05-18 12:15:00,Online,Amazon,Debit
+T026,450.0,Movie tickets,6,2020-02-24 14:48:00,Card,Cinema Hall,Debit
